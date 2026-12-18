@@ -7,3 +7,4 @@ backend/__pycache__/
 frontend/dist
 frontend/node_modules
 .vite/
+.next/
